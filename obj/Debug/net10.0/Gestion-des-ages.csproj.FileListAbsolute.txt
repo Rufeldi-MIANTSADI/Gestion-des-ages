@@ -1,0 +1,14 @@
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\bin\Debug\net10.0\Gestion-des-ages.exe
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\bin\Debug\net10.0\Gestion-des-ages.deps.json
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\bin\Debug\net10.0\Gestion-des-ages.runtimeconfig.json
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\bin\Debug\net10.0\Gestion-des-ages.dll
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\bin\Debug\net10.0\Gestion-des-ages.pdb
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\obj\Debug\net10.0\Gestion-des-ages.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\obj\Debug\net10.0\Gestion-des-ages.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\obj\Debug\net10.0\Gestion-des-ages.AssemblyInfo.cs
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\obj\Debug\net10.0\Gestion-des-ages.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\obj\Debug\net10.0\Gestion-des-ages.dll
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\obj\Debug\net10.0\refint\Gestion-des-ages.dll
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\obj\Debug\net10.0\Gestion-des-ages.pdb
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\obj\Debug\net10.0\Gestion-des-ages.genruntimeconfig.cache
+C:\Users\HP\Downloads\WORSPACE\Gestion-des-ages\obj\Debug\net10.0\ref\Gestion-des-ages.dll
